@@ -690,6 +690,11 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 <!---LeetCode Topics End-->
