@@ -11,7 +11,7 @@
  */
 public class Solution {
     public boolean hasCycle(ListNode head) {
-        HashSet<ListNode> set = new HashSet<>();
+        Set<ListNode> set = new HashSet<>();
 
         ListNode curr = head;
 
