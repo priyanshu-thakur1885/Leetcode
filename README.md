@@ -201,6 +201,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1462-course-schedule-iv](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1462-course-schedule-iv/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2045-second-minimum-time-to-reach-destination/) | Hard |
+| [2076-process-restricted-friend-requests](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -279,6 +280,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
