@@ -10,19 +10,19 @@
  * }
  */
 public class Solution {
-    public boolean hasCycle(ListNode head) {
-        Set<ListNode> set = new HashSet<>();
-
-        ListNode curr = head;
-
-        while(curr!=null){
-            if(set.contains(curr)){
+    public boolean hasCycle(ListNode head) 
+    {
+        if(head==null)
+            return false;
+        ListNode big=head;
+        ListNode baby=head;
+        while(big.next!=null && big.next.next!=null)
+        {
+            baby=baby.next;
+            big=big.next.next;
+            if(baby==big)
                 return true;
-            }
-
-            set.add(curr);
-            curr = curr.next;
         }
-        return false;
+    return false;
     }
 }
