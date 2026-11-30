@@ -697,6 +697,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0024-swap-nodes-in-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0141-linked-list-cycle](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0141-linked-list-cycle/) | Easy |
@@ -706,6 +707,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
