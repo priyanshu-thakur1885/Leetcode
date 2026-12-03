@@ -1,31 +1,28 @@
-import java.util.*;
-
 class Solution {
-
     public boolean isValid(String s) {
-
-        Map<Character, Character> map = new HashMap<>();
-
-        map.put(')', '(');
-        map.put('}', '{');
-        map.put(']', '[');
-
-        Deque<Character> stack = new ArrayDeque<>();
-
-        for (char ch : s.toCharArray()) {
-
-            if (map.containsKey(ch)) {
-
-                if (stack.isEmpty() ||
-                    stack.pop() != map.get(ch)) {
+        Deque<Character> d = new ArrayDeque<>();
+        for(char ch : s.toCharArray()){
+            if(ch=='(' || ch == '{' || ch == '['){
+                d.push(ch);
+            }else{
+                
+                if(d.isEmpty()){
                     return false;
                 }
-
-            } else {
-                stack.push(ch);
+                char top = d.pop();
+                if(ch == ')' && top!='('){
+                    return false;
+                }
+                if(ch == '}' && top!='{'){
+                    return false;
+                }
+                if(ch == ']' && top!='['){
+                    return false;
+                }
             }
-        }
 
-        return stack.isEmpty();
+            
+        }
+        return d.isEmpty();
     }
 }
