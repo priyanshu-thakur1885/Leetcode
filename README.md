@@ -205,6 +205,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1584-min-cost-to-connect-all-points](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2045-second-minimum-time-to-reach-destination/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +269,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1710-maximum-units-on-a-truck](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -342,6 +344,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1462-course-schedule-iv](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1462-course-schedule-iv/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -747,4 +750,16 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
