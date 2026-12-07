@@ -1,10 +1,23 @@
 class Solution {
     public int minimumBuckets(String hamsters) {
-        if (("H" + hamsters + "H").contains("HHH"))
-            return -1;
         int n = hamsters.length();
-        int count = n - hamsters.replace("H", "").length();
-        int pairs = (n - hamsters.replace("H.H", "").length()) / 3;
-        return count - pairs;
+        int count = 0;
+        int i = 0;
+        while (i < n) {
+            if (hamsters.charAt(i) == 'H') {
+                if (i + 1 < n && hamsters.charAt(i + 1) == '.') {
+                    count++;
+                    i += 3;
+                } else if (i > 0 && hamsters.charAt(i - 1) == '.') {
+                    count++;
+                    i++;
+                } else {
+                    return -1;
+                }
+            } else {
+                i++;
+            }
+        }
+        return count;
     }
 }
