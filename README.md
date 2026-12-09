@@ -272,6 +272,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2256-minimum-average-difference](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -546,6 +547,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -571,6 +573,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0454-4sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0454-4sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
@@ -679,6 +682,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
