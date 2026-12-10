@@ -198,6 +198,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0104-maximum-depth-of-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1462-course-schedule-iv](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1462-course-schedule-iv/) | Medium |
@@ -360,6 +361,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1462-course-schedule-iv](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1462-course-schedule-iv/) | Medium |
@@ -627,6 +629,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -654,6 +657,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
