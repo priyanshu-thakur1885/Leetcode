@@ -274,6 +274,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2256-minimum-average-difference](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -438,6 +439,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0867-transpose-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Ordered Set
@@ -577,6 +579,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0454-4sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0454-4sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
