@@ -649,6 +649,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -661,6 +662,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0278-first-bad-version](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0363-max-sum-of-rectangle-no-larger-than-k/) | Hard |
 | [0493-reverse-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0493-reverse-pairs/) | Hard |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0704-binary-search](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Binary Tree
@@ -681,6 +683,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
