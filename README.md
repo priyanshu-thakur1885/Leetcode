@@ -281,6 +281,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0867-transpose-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0948-bag-of-tokens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
@@ -456,6 +457,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0455-assign-cookies](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0948-bag-of-tokens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
@@ -467,6 +469,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0455-assign-cookies/) | Easy |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -630,6 +633,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0451-sort-characters-by-frequency](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0454-4sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0454-4sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -755,6 +759,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -876,4 +881,8 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
