@@ -288,6 +288,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2256-minimum-average-difference](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -525,6 +526,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0682-baseball-game](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0682-baseball-game/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -546,6 +548,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Monotonic Queue
