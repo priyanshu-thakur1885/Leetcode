@@ -444,6 +444,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1710-maximum-units-on-a-truck](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -467,6 +468,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Quicksort
@@ -617,6 +619,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -646,6 +649,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2301-match-substring-after-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -762,6 +766,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0387-first-unique-character-in-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
