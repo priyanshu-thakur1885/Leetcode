@@ -310,6 +310,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Union-Find
@@ -471,6 +472,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -497,6 +499,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2295-replace-elements-in-an-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -654,6 +657,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
