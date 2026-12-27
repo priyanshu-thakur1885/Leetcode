@@ -247,6 +247,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0033-search-in-rotated-sorted-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0039-combination-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0045-jump-game-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0048-rotate-image](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
@@ -843,6 +844,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0113-path-sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0494-target-sum/) | Medium |
