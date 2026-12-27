@@ -1,45 +1,55 @@
 import java.util.*;
 
 class Solution {
-    public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        List<List<Integer>> answer = new ArrayList<>();
 
-        backtrack(candidates, target, 0,
-                  new ArrayList<>(), answer);
+    public void findCombinations(
+        int index,
+        int[] arr,
+        int target,
+        ArrayList<Integer> current,
+        List<List<Integer>> ans
+    ) {
 
-        return answer;
-    }
-
-    private void backtrack(int[] candidates, int target,
-                           int index,
-                           List<Integer> current,
-                           List<List<Integer>> answer) {
-
-        // Target reached
+        // Target achieved
         if (target == 0) {
-            answer.add(new ArrayList<>(current));
+            ans.add(new ArrayList<>(current));
             return;
         }
 
-        // Target exceeded
-        if (target < 0) {
+        // No candidates left
+        if (index == arr.length) {
             return;
         }
 
-        for (int i = index; i < candidates.length; i++) {
+        // Pick the current element
+        if (arr[index] <= target) {
+            current.add(arr[index]);
 
-            // Choose
-            current.add(candidates[i]);
+            findCombinations(
+                index, arr, target - arr[index],
+                current, ans
+            );
 
-            // Explore
-            backtrack(candidates,
-                      target - candidates[i],
-                      i,
-                      current,
-                      answer);
-
-            // Undo
             current.remove(current.size() - 1);
         }
+
+        // Skip the current element
+        findCombinations(
+            index + 1, arr, target,
+            current, ans
+        );
+    }
+
+    public List<List<Integer>> combinationSum(
+        int[] candidates, int target
+    ) {
+        List<List<Integer>> ans = new ArrayList<>();
+
+        findCombinations(
+            0, candidates, target,
+            new ArrayList<>(), ans
+        );
+
+        return ans;
     }
 }
