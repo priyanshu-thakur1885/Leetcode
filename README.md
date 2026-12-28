@@ -347,6 +347,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0045-jump-game-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
@@ -607,6 +608,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0003-longest-substring-without-repeating-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0014-longest-common-prefix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0058-length-of-last-word](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0058-length-of-last-word/) | Easy |
@@ -846,6 +848,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0077-combinations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0077-combinations/) | Medium |
 | [0113-path-sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0113-path-sum-ii/) | Medium |
@@ -903,6 +906,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
