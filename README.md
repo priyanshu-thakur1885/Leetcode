@@ -205,6 +205,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0463-island-perimeter](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0542-01-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -283,6 +284,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0493-reverse-pairs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0494-target-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0494-target-sum/) | Medium |
 | [0498-diagonal-traverse](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0498-diagonal-traverse/) | Medium |
+| [0542-01-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0682-baseball-game](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0695-max-area-of-island](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0704-binary-search/) | Easy |
@@ -369,6 +371,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0435-non-overlapping-intervals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0494-target-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [0542-01-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0576-out-of-boundary-paths](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0576-out-of-boundary-paths/) | Medium |
 | [0650-2-keys-keyboard](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0650-2-keys-keyboard/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -818,6 +821,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0363-max-sum-of-rectangle-no-larger-than-k/) | Hard |
 | [0463-island-perimeter](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0498-diagonal-traverse](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0498-diagonal-traverse/) | Medium |
+| [0542-01-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0867-transpose-matrix](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
