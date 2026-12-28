@@ -251,6 +251,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0045-jump-game-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0075-sort-colors/) | Medium |
@@ -852,6 +853,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0022-generate-parentheses](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0077-combinations/) | Medium |
 | [0113-path-sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
@@ -926,4 +928,8 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | ------- | ------- |
 | [1122-relative-sort-array](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
