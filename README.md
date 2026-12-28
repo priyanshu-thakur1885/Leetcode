@@ -847,6 +847,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0039-combination-sum/) | Medium |
+| [0077-combinations](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0077-combinations/) | Medium |
 | [0113-path-sum-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0494-target-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0494-target-sum/) | Medium |
