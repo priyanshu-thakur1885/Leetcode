@@ -380,6 +380,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2262-total-appeal-of-a-string](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3333-find-the-original-typed-string-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3333-find-the-original-typed-string-ii/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -642,6 +643,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3333-find-the-original-typed-string-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3333-find-the-original-typed-string-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -695,6 +697,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2222-number-of-ways-to-select-buildings](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2256-minimum-average-difference](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [3333-find-the-original-typed-string-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3333-find-the-original-typed-string-ii/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
