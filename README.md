@@ -317,6 +317,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [3842-toggle-light-bulbs](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -686,6 +687,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [2256-minimum-average-difference](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
