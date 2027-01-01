@@ -415,6 +415,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0463-island-perimeter](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -728,6 +729,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Binary Search Tree
@@ -763,6 +765,7 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | [0226-invert-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -954,4 +957,8 @@ Reaching 400+ solved problems is an important milestone in my DSA journey, but i
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0051-n-queens/) | Hard |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/priyanshu-thakur1885/Leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
